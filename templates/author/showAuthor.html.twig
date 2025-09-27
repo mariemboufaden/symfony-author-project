@@ -1,0 +1,10 @@
+<h1>Détail de l'auteur</h1>
+
+{% if author %}
+    <p>Nom : <strong>{{ author.username|upper }}</strong></p>
+    <p>Email : {{ author.email }}</p>
+    <p>Nombre de livres : {{ author.nb_books }}</p>
+    <img src="{{ author.picture }}" alt="{{ author.username }}" width="150">
+{% else %}
+    <p>Auteur non trouvé.</p>
+{% endif %}
